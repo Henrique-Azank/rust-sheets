@@ -1,0 +1,13 @@
+[package]
+name = "rust-sheets"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+eframe = "0.24"
+egui = "0.24"
+
+[[bin]]
+name = "rust-sheets"
+path = "src/main.rs"
